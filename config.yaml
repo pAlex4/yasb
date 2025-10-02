@@ -36,9 +36,10 @@ bars:
     widgets:
       left:
       - "glazewm-grouper"
-      - "active_window"
       center:
+      - "active_window"
       - "home"
+      - "glazewm_tiling_direction"
       right:
       - "systeminfo-grouper"
       - "volume"
@@ -60,19 +61,19 @@ widgets:
   active_window:
     type: "yasb.active_window.ActiveWindowWidget"
     options:
-      label: "{win[title]}"
+      label: ""
       label_alt: "[class_name='{win[class_name]}' exe='{win[process][name]}' hwnd={win[hwnd]}]"
-      label_no_window: ""
+      label_no_window: "X"
       label_icon: true
       label_icon_size: 21
-      max_length: 1
-      max_length_ellipsis: ""
+      max_length: 30
+      max_length_ellipsis: "..."
       monitor_exclusive: true
   clock:
     type: "yasb.clock.ClockWidget"
     options:
-      label: "{%a, %d %b %H:%M}"
-      label_alt: "{%A, %d %B %Y %H:%M}"
+      label: "{%a %d %b | %I:%M %p}"
+      label_alt: "{%A %d %B %Y | %H:%M:%S}"
       timezones: []
       calendar: 
         blur: false
@@ -270,6 +271,5 @@ widgets:
     options:
       class_name: "glazewm-grouper"
       widgets: [
-        "glazewm_tiling_direction",
         "glazewm_workspaces"
       ]
