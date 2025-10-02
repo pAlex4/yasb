@@ -1,5 +1,3 @@
-# This is default and very simple configuration file for Yasb. 
-# For more information about configuration options, please visit the Wiki https://github.com/amnweb/yasb/wiki
 watch_stylesheet: true
 watch_config: true
 debug: false
@@ -16,7 +14,7 @@ bars:
       enabled: true
       duration: 400
     blur_effect:
-      enabled: false
+      enabled: true
       acrylic: false
       dark_mode: false
       round_corners: false
@@ -35,7 +33,7 @@ bars:
       right: 5
     widgets:
       left:
-      - "glazewm-grouper"
+      - "glazewm_workspaces"
       center:
       - "active_window"
       - "home"
@@ -184,8 +182,8 @@ widgets:
   memory:
     type: "yasb.memory.MemoryWidget"
     options:
-      label: "<span>\uf4bc</span> {virtual_mem_free}/{virtual_mem_total}"
-      label_alt: "<span>\uf4bc</span> VIRT: {virtual_mem_percent}% SWAP: {swap_mem_percent}%"
+      label: "<span>\ue266</span> {virtual_mem_free}/{virtual_mem_total}"
+      label_alt: "<span>\ue266</span> VIRT: {virtual_mem_percent}% SWAP: {swap_mem_percent}%"
       update_interval: 5000
       callbacks:
         on_left: "toggle_label"
@@ -196,15 +194,15 @@ widgets:
         medium: 50
         high: 90
       histogram_icons:
-        - "\u2581" # 0%
-        - "\u2581" # 10%
-        - "\u2582" # 20%
-        - "\u2583" # 30%
-        - "\u2584" # 40%
-        - "\u2585" # 50%
-        - "\u2586" # 60%
-        - "\u2587" # 70%
-        - "\u2588" # 80%+
+        - "\ue266" # 0%
+        - "\ue266" # 10%
+        - "\ue266" # 20%
+        - "\ue266" # 30%
+        - "\ue266" # 40%
+        - "\ue266" # 50%
+        - "\ue266" # 60%
+        - "\ue266" # 70%
+        - "\ue266" # 80%+
       label_shadow:
         enabled: true
         color: "black"
@@ -265,11 +263,4 @@ widgets:
         "cpu",
         "memory",
         "wifi"
-      ]
-  glazewm-grouper:
-    type: "yasb.grouper.GrouperWidget"
-    options:
-      class_name: "glazewm-grouper"
-      widgets: [
-        "glazewm_workspaces"
       ]

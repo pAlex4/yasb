@@ -1,36 +1,45 @@
-/* 
-This is default and very simple styles file for Yasb. 
-For more information about configuration options, please visit the Wiki https://github.com/amnweb/yasb/wiki
-*/
 :root {
-    --mauve: #cba6f7;
-    --red: #f38ba8;
-    --yellow: #ffd16d;
-    --blue: #448fff;
-    --lavender: #b4befe;
-    --text1: #d4d9eb;
-    --text2: #8f929e;
-    --text3: #9399b2;
-    --text4: #7f849c;
-    --bg-color1: #191919;
-    --bg-color2: #333333;
+    --text-size: 10pt;
+    --icon-size: 12pt;
+    --window-icon-size: 16pt;
+    
+    --text-color: #FFFFFF;
+
+    --background-color-primary: #1B1716;
+    --background-color-secondary: #2E2E2E;
+
+    --ontos-color-main: rgba(209, 55, 48);
+    --ontos-color-primary: rgba(108, 233, 254);
+    --ontos-color-secondary: rgba(245, 219, 114);
+
+    --pneuma-color-main: #63C3A7;
+    --pneuma-color-primary: #C5494E;
+    --pneuma-color-secondary: #E2D190;
+
+    --logos-color-main: rgba(122, 34, 251);
+    --logos-color-primary: rgba(168, 126, 93);
+    --logos-color-secondary: rgba(193, 193, 205); 
+    
+    --color-main: var(--pneuma-color-main);
+    --color-primary: var(--pneuma-color-primary);
+    --color-secondary: var(--pneuma-color-secondary);
 }
 * {
     font-size: 12px;
-    color: var(--text1);
+    color: var(--text-color);
     font-weight: 600;
-    font-family: "Xenoblade", "segoe UI", "JetBrainsMono NFP";
+    font-family: "segoe UI", "JetBrainsMono NFP";
 }
 .yasb-bar {
-    background-color: var(--bg-color1);
+    background-color: var(--background-color-primary);
     border-radius: 8px;
-    border: 1px solid var(--bg-color2);
+    border: 1px solid var(--background-color-secondary);
 }
 /* Global styles for ToolTip */
 .tooltip {
-    background-color: var(--bg-color1);
+    background-color: var(--background-color-primary);
     border-radius: 4px;
-    color: var(--text1);
+    color: var(--text-color);
     padding: 5px 10px;
     font-size: 12px;
     font-family: 'Segoe UI';
@@ -40,7 +49,7 @@ For more information about configuration options, please visit the Wiki https://
 /* Global context menu style */
 .context-menu,
 .context-menu .menu-checkbox {
-    background-color: var(--bg-color1);
+    background-color: var(--background-color-primary);
     border: none;
     padding: 4px 0px;
     font-family: 'Segoe UI';
@@ -60,29 +69,26 @@ For more information about configuration options, please visit the Wiki https://
     border-radius: 6px;
     min-width: 100px;
 }
-
 .context-menu::item:selected,
 .context-menu .menu-checkbox:hover {
-    background-color: var(--bg-color2);
+    background-color: var(--background-color-secondary);
     color: #FFFFFF;
 }
-
 .context-menu::separator {
     height: 1px;
-    background-color: #404040;
+    background-color: var(--background-color-secondary);
     margin: 4px 8px;
 }
 .context-menu::item:disabled {
-    color: #666666;
+    color: var(--background-color-primary);
     background-color: transparent;
 }
-
 .context-menu .menu-checkbox .checkbox {
     border: none;
     padding: 8px 16px;
     font-size: 12px;
     margin: 0;
-    color: var(--text1);
+    color: var(--text-color);
     font-family: 'Segoe UI'
 }
 .context-menu .submenu::item:disabled {
@@ -90,7 +96,7 @@ For more information about configuration options, please visit the Wiki https://
     padding-left: 16px;
 }
 .context-menu .menu-checkbox .checkbox:unchecked {
-    color: var(--text2)
+    color: var(--text-color)
 }
 .context-menu .menu-checkbox .checkbox::indicator {
     width: 12px;
@@ -99,29 +105,29 @@ For more information about configuration options, please visit the Wiki https://
     margin-right: 8px;
 }
 .context-menu .menu-checkbox .checkbox::indicator:unchecked {
-    background: #444444;
+    background: var(--background-color-primary);
     border-radius: 2px;
 }
 .context-menu .menu-checkbox .checkbox::indicator:checked {
-    background: var(--blue);
+    background: var(--color-main);
     border-radius: 2px;
 }
 .context-menu .menu-checkbox .checkbox:focus {
     outline: none;
 }
-
 .widget {
     padding: 0 12px;
     margin: 0;
 }
 .icon {
-    font-size: 16px;
+    font-size: var(--icon-size);
 }
 .widget .label {
     padding: 0px 2px;
 }
+/*Power menu*/
 .power-menu-widget .label {
-    color: #f38ba8;
+    color: var(--color-main);
     font-size: 13px;
 }
 .power-menu-popup {
@@ -132,13 +138,13 @@ For more information about configuration options, please visit the Wiki https://
     width: 180px;
     height: 230px;
     border-radius: 8px;
-    background-color: var(--bg-color1);
+    background-color: var(--background-color-primary);
     border: 4px solid transparent;
     margin: 0px;
 }
 .power-menu-popup .button.hover {
-    background-color: var(--bg-color1);
-    border: 4px solid var(--bg-color1);
+    background-color: var(--background-color-primary);
+    border: 4px solid var(--background-color-primary);
 }
 .power-menu-popup .button .label {
     margin-bottom: 8px;
@@ -173,66 +179,67 @@ For more information about configuration options, please visit the Wiki https://
 .uptime {
     font-size: 14px;
     margin-bottom: 10px;
-    color: var(--text4);
+    color: var(--color-main);
     font-weight: 600;
 }
-.microphone-widget {
-    padding: 0 6px 0 6px;
-}
-.microphone-widget .icon {
-    font-size: 18px;
-}
-.microphone-widget .icon {
-    color: var(--mauve);
-}
-.volume-widget .icon {
-    font-size: 17px;
-    color: var(--blue);
-    margin: 0px 2px 0 0;
-}
 
+/*home widget*/
 .home-widget {
     padding: 0 12px;
     margin: 0;
 }
 .home-widget .icon {
     font-family: "Xenoblade";
-    color: var(--lavender);
+    color: var(--color-main);
     font-size: 25pt;
 
 }
 .home-widget .icon:hover {
-    color: var(--text1);
 }
 .home-menu {
-    background-color: var(--bg-color1);
+    background-color: var(--background-color-primary);
     border-radius: 8px;
-    border: 1px solid var(--bg-color2);
+    border: 1px solid var(--background-color-secondary);
 }
 .home-menu .menu-item {
     padding: 8px 48px 9px 16px;
     font-size: 12px;
     font-family: 'Segoe UI';
-    color: var(--text1);
+    color: var(--text-color);
     font-weight: 600;
 }
 .home-menu .menu-item:hover {
-    background-color: rgba(128, 130, 158, 0.15);
-    color: #fff;
+    background-color: var(--color-primary);
 }
 .home-menu .separator {
     max-height: 1px;
-    background-color: rgba(128, 130, 158, 0.3);
+    background-color: var(--background-color-secondary);
+}
+/*Active window*/
+.active-window-widget {
+    padding: 0 4px;
+}
+.active-window-widget.your_class {} /* If you are using class_name option */
+.active-window-widget .widget-container {
+}
+.active-window-widget .widget-container .label {
+    padding: 0;
+    font-size: 21px;
+    font-style: italic;
+}
+.active-window-widget .widget-container .label.alt {
+}
+.active-window-widget .widget-container .icon {
 }
 .calendar {
-    background-color: var(--bg-color1);
+    background-color: var(--background-color-primary);
     border-radius: 8px;
-    border: 1px solid var(--bg-color2);
+    border: 1px solid var(--background-color-secondary);
 }
 .calendar .calendar-table,
 .calendar .calendar-table::item {
-    background-color: rgba(17, 17, 27, 0);
-    color: rgba(162, 177, 196, 0.85);
+    background-color: var(--background-color-primary);
+    color: var(--text-color);
     font-family: "Segoe UI";
     margin: 0;
     padding: 0;
@@ -240,8 +247,8 @@ For more information about configuration options, please visit the Wiki https://
     outline: none;
 }
 .calendar .calendar-table::item:selected {
-    color: #000000;
-    background-color: var(--blue);
+    color: var(--background-color-secondary);
+    background-color: var(--color-main);
     border-radius: 10px;
 }
 .calendar .day-label {
@@ -254,7 +261,7 @@ For more information about configuration options, please visit the Wiki https://
 .calendar .holiday-label {
     font-family: "Segoe UI";
     font-size: 16px;
-    color: #fff;
+    color: var(--text-color);
     font-weight: 700;
     min-width: 180px;
     max-width: 180px;
@@ -278,61 +285,65 @@ For more information about configuration options, please visit the Wiki https://
     color: rgb(255, 255, 255);
     margin-top: -20px;
 }
-
+/*GlazeWM*/
+.glazewm-grouper .container {
+    background-color: var(--background-color-secondary);
+    border: 1px solid var(--color-secondary);
+    margin: 4 0px;
+    border-radius: 6px;
+}
 .glazewm-workspaces {
     margin: 0;
 }
-
 .glazewm-workspaces .ws-btn {
     font-size: 14px;
     background-color: transparent;
     border: none;
-    padding: 0px 4px 0px 4px;
+    border-radius: 6px;
+    padding: 2px 6px;
     margin: 0 2px 0 2px;
-    color: #CDD6F4;
+    color: var(--color-primary);
 }
-
 .glazewm-workspaces .ws-btn.active_populated {
-    color: #C2DAF7;
-    background-color: #727272;
+    color: var(--color-main);
+    background-color: var(--color-primary);
 }
 .glazewm-workspaces .ws-btn.active_empty {
-    color: #7D8B9D;
-    background-color: #727272;
+    color: var(--text-color);
+    background-color: var(--color-primary);
 }
-
 .glazewm-workspaces .ws-btn.populated {
-    color: #C2DAF7;
+    color: var(--text-color);
 }
-
 .glazewm-workspaces .ws-btn.empty {
-    color: #7D8B9D;
+    color: var(--text-color);
 }
-
 .glazewm-workspaces .ws-btn:hover,
 .glazewm-workspaces .ws-btn.populated:hover,
 .glazewm-workspaces .ws-btn.empty:hover {
-    background-color: #727272;
+    background-color: var(--color-primary);
 }
-
 .glazewm-tiling-direction {
     background-color: transparent;
     padding: 0;
     margin: 0;
 }
-
 .glazewm-tiling-direction .btn {
-    font-size: 18px;
-    width: 14px;
+    font-size: 18pt;
     padding: 0 4px 0 4px;
-    color: #CDD6F4;
+    color: var(--color-primary);
     border: none;
 }
-
 .glazewm-tiling-direction .btn:hover {
-    background-color: #727272;
+    background-color: var(--background-color-secondary);
 }
-
+/*System info*/
+.systeminfo-grouper .container { /* The name of the css class is the name given in the config */
+    background-color: rgba(46, 52, 64, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 4 0px;
+    border-radius: 12px;
+}
 .wifi-menu {
     font-family: 'Segoe UI';
     background-color: rgba(17, 17, 27, 0.4);
@@ -340,15 +351,12 @@ For more information about configuration options, please visit the Wiki https://
     min-height: 375px;
     min-width: 375px;
 }
-
 .wifi-menu .progress-bar {
     max-height: 2px;
 }
-
 .wifi-menu .progress-bar::chunk {
     background-color: #4cc2ff;
 }
-
 .wifi-menu .header {
     font-family: 'Segoe UI';
     font-size: 14px;
@@ -359,7 +367,6 @@ For more information about configuration options, please visit the Wiki https://
     color: white;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
-
 .wifi-menu .error-message {
     font-family: 'Segoe UI';
     font-size: 14px;
@@ -370,62 +377,51 @@ For more information about configuration options, please visit the Wiki https://
     color: white;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
-
 .wifi-menu .wifi-list {
     background-color: rgba(17, 17, 27, 0.8);
     margin-right: 3px;
 }
-
 .wifi-menu .wifi-item {
     min-height: 35px;
     padding: 2px 12px;
     margin: 2px 4px;
 }
-
 .wifi-menu .wifi-item:hover {
     background-color: rgba(255, 255, 255, 0.05);
     border-radius: 6px;
 }
-
 .wifi-menu .wifi-item[active=true] {
     background-color: rgba(255, 255, 255, 0.15);
     font-size: 14px;
     border-radius: 6px;
     min-height: 80px;
 }
-
 .wifi-menu .wifi-item .icon {
     font-family: 'Segoe Fluent Icons';
     font-size: 26px;
     margin-right: 10px;
 }
-
 .wifi-menu .wifi-item .name {
     font-family: 'Segoe UI';
     font-size: 14px;
     margin-right: 10px;
 }
-
 .wifi-menu .wifi-item .password {
     font-family: 'Segoe UI';
     background-color: transparent;
     font-size: 14px;
 }
-
 .wifi-menu .wifi-item .status {
     font-family: 'Segoe UI';
     font-size: 14px;
 }
-
 .wifi-menu .wifi-item .strength {
     font-family: 'Segoe UI';
     font-size: 14px;
 }
-
 .wifi-menu .wifi-item .controls-container {
     padding-top: 8px;
 }
-
 .wifi-menu .wifi-item .connect {
     background-color: rgba(255, 255, 255, 0.15);
     padding: 4px 30px;
@@ -433,15 +429,12 @@ For more information about configuration options, please visit the Wiki https://
     border: none;
     font-size: 14px;
 }
-
 .wifi-menu .wifi-item .connect:hover {
     background-color: rgba(255, 255, 255, 0.2);
 }
-
 .wifi-menu .wifi-item .connect:pressed {
     background-color: rgba(255, 255, 255, 0.3);
 }
-
 .wifi-menu .footer {
     font-size: 12px;
     font-weight: 600;
@@ -451,7 +444,6 @@ For more information about configuration options, please visit the Wiki https://
     background-color: rgba(17, 17, 27, 0.6);
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
-
 .wifi-menu .footer .settings-button {
     font-family: 'Segoe UI';
     background-color: transparent;
@@ -461,7 +453,6 @@ For more information about configuration options, please visit the Wiki https://
     min-height: 26px;
     color: #fff;
 }
-
 .wifi-menu .footer .refresh-icon {
     font-family: 'Segoe Fluent Icons';
     background-color: transparent;
@@ -470,39 +461,12 @@ For more information about configuration options, please visit the Wiki https://
     min-height: 26px;
     color: #fff;
 }
-
 .wifi-menu .footer .refresh-icon:hover {
     background-color: rgba(255, 255, 255, 0.1);
     border-radius: 4px;
 }
-
-.systeminfo-grouper .container { /* The name of the css class is the name given in the config */
-    background-color: rgba(46, 52, 64, 0.8);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    margin: 4 0px;
-    border-radius: 12px;
-}
-
-.glazewm-grouper .container {
-    background-color: rgba(46, 52, 64, 0.8);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    margin: 4 0px;
-    border-radius: 12px;
-}
-
-.active-window-widget {
-    padding: 0;
-}
-.active-window-widget.your_class {} /* If you are using class_name option */
-.active-window-widget .widget-container {
-}
-.active-window-widget .widget-container .label {
-    padding: 0;
-    margin: 0;
-    font-size: 21px;
-    font-style: italic;
-}
-.active-window-widget .widget-container .label.alt {
-}
-.active-window-widget .widget-container .icon {
+.volume-widget .icon {
+    font-size: 17px;
+    color: var(--color-main);
+    margin: 0px 2px 0 0;
 }
