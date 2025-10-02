@@ -5,10 +5,11 @@
     
     --text-color: #FFFFFF;
 
-    --background-color-primary: #1B1716;
-    --background-color-secondary: #2E2E2E;
+    --bg-color-primary: #1B1716;
+    --bg-color-secondary: #2E2E2E;
+    --bg-color-highlight: #666462;
 
-    --ontos-color-main: rgba(209, 55, 48);
+    --ontos-color-main: rgba(209, 55, 48, 1);
     --ontos-color-primary: rgba(108, 233, 254);
     --ontos-color-secondary: rgba(245, 219, 114);
 
@@ -16,7 +17,7 @@
     --pneuma-color-primary: #C5494E;
     --pneuma-color-secondary: #E2D190;
 
-    --logos-color-main: rgba(122, 34, 251);
+    --logos-color-main: #7A22FB;
     --logos-color-primary: rgba(168, 126, 93);
     --logos-color-secondary: rgba(193, 193, 205); 
     
@@ -30,14 +31,24 @@
     font-weight: 600;
     font-family: "segoe UI", "JetBrainsMono NFP";
 }
-.pneuma-bar {
-    background-color: var(--background-color-primary);
-    border-radius: 8px;
-    border: 1px solid var(--background-color-secondary);
+.ontos-bar,
+.pneuma-bar,
+.logos-bar {
+    background-color: transparent;
+    border-bottom: 1px solid var(--bg-color-secondary);
 }
+
+/*Containers*/
+.container-right {
+}
+.container-center {
+}
+.container-right {
+}
+
 /* Global styles for ToolTip */
 .tooltip {
-    background-color: var(--background-color-primary);
+    background-color: var(--bg-color-primary);
     border-radius: 4px;
     color: var(--text-color);
     padding: 5px 10px;
@@ -46,15 +57,16 @@
     font-weight: 600;
     margin-top: 4px;
 }
+
 /* Global context menu style */
 .context-menu,
 .context-menu .menu-checkbox {
-    background-color: var(--background-color-primary);
+    background-color: var(--bg-color-primary);
     border: none;
     padding: 4px 0px;
     font-family: 'Segoe UI';
     font-size: 12px;
-    color: var(--text1)
+    color: var(--text-color)
 }
 .context-menu::right-arrow {
     width: 8px;
@@ -71,16 +83,16 @@
 }
 .context-menu::item:selected,
 .context-menu .menu-checkbox:hover {
-    background-color: var(--background-color-secondary);
+    background-color: var(--bg-color-secondary);
     color: #FFFFFF;
 }
 .context-menu::separator {
     height: 1px;
-    background-color: var(--background-color-secondary);
+    background-color: var(--bg-color-secondary);
     margin: 4px 8px;
 }
 .context-menu::item:disabled {
-    color: var(--background-color-primary);
+    color: var(--bg-color-primary);
     background-color: transparent;
 }
 .context-menu .menu-checkbox .checkbox {
@@ -105,7 +117,7 @@
     margin-right: 8px;
 }
 .context-menu .menu-checkbox .checkbox::indicator:unchecked {
-    background: var(--background-color-primary);
+    background: var(--bg-color-primary);
     border-radius: 2px;
 }
 .context-menu .menu-checkbox .checkbox::indicator:checked {
@@ -125,81 +137,34 @@
 .widget .label {
     padding: 0px 2px;
 }
-/*Power menu*/
-.power-menu-widget .label {
-    color: var(--color-main);
-    font-size: 13px;
-}
-.power-menu-popup {
-    background-color: transparent
-}
-.power-menu-popup .button {
-    padding: 0;
-    width: 180px;
-    height: 230px;
-    border-radius: 8px;
-    background-color: var(--background-color-primary);
-    border: 4px solid transparent;
-    margin: 0px;
-}
-.power-menu-popup .button.hover {
-    background-color: var(--background-color-primary);
-    border: 4px solid var(--background-color-primary);
-}
-.power-menu-popup .button .label {
-    margin-bottom: 8px;
-    font-size: 16px;
-    font-weight: 500;
-    color: var(--text3)
-}
-.power-menu-popup .button .icon {
-    font-size: 64px;
-    padding-top: 32px;
-    color: var(--text4)
-}
-.power-menu-popup .button.hover .label,
-.power-menu-popup .button.hover .icon {
-    color: rgba(255, 255, 255, 0.808)
-}
-.power-menu-popup .button.cancel .icon {
-    padding: 0;
-    margin: 0;
-}
-.power-menu-popup .button.cancel .label {
-    color: var(--red);
-    margin: 0;
-}
-.power-menu-popup .button.cancel {
-    height: 32px;
-    border-radius: 4px;
-}
-.power-menu-popup .button.cancel.hover .label {
-    color: rgb(255, 255, 255)
-}
-.uptime {
-    font-size: 14px;
-    margin-bottom: 10px;
-    color: var(--color-main);
-    font-weight: 600;
-}
 
 /*home widget*/
 .home-widget {
     padding: 0 12px;
-    margin: 0;
 }
 .home-widget .icon {
     font-family: "Xenoblade";
     color: var(--color-main);
     font-size: 25pt;
+}
+.ontos-bar .home-widget .icon {
+    color: var(--ontos-color-main);
+
+}
+.pneuma-bar .home-widget .icon {
+    color: var(--pneuma-color-main);
+
+}
+.logos-bar .home-widget .icon {
+    color: var(--logos-color-main);
 
 }
 .home-widget .icon:hover {
 }
 .home-menu {
-    background-color: var(--background-color-primary);
+    background-color: var(--bg-color-primary);
     border-radius: 8px;
-    border: 1px solid var(--background-color-secondary);
+    border: 1px solid var(--bg-color-secondary);
 }
 .home-menu .menu-item {
     padding: 8px 48px 9px 16px;
@@ -213,8 +178,9 @@
 }
 .home-menu .separator {
     max-height: 1px;
-    background-color: var(--background-color-secondary);
+    background-color: var(--bg-color-secondary);
 }
+
 /*Active window*/
 .active-window-widget {
     padding: 0 4px;
@@ -231,63 +197,12 @@
 }
 .active-window-widget .widget-container .icon {
 }
-.calendar {
-    background-color: var(--background-color-primary);
-    border-radius: 8px;
-    border: 1px solid var(--background-color-secondary);
-}
-.calendar .calendar-table,
-.calendar .calendar-table::item {
-    background-color: var(--background-color-primary);
-    color: var(--text-color);
-    font-family: "Segoe UI";
-    margin: 0;
-    padding: 0;
-    border: none;
-    outline: none;
-}
-.calendar .calendar-table::item:selected {
-    color: var(--background-color-secondary);
-    background-color: var(--color-main);
-    border-radius: 10px;
-}
-.calendar .day-label {
-    margin-top: 20px;
-}
-.calendar .day-label,
-.calendar .month-label,
-.calendar .date-label,
-.calendar .week-label,
-.calendar .holiday-label {
-    font-family: "Segoe UI";
-    font-size: 16px;
-    color: var(--text-color);
-    font-weight: 700;
-    min-width: 180px;
-    max-width: 180px;
-}
-.calendar .week-label,
-.calendar .holiday-label {
-    font-size: 12px;
-    font-weight: 600;
-    color: rgba(162, 177, 196, 0.85);
-}
-.calendar .holiday-label {
-    color: rgba(162, 177, 196, 0.85);
-    font-weight: 700;
-}
-.calendar .month-label {
-    font-weight: normal;
-}
-.calendar .date-label {
-    font-size: 88px;
-    font-weight: 900;
-    color: rgb(255, 255, 255);
-    margin-top: -20px;
-}
+
+
+
 /*GlazeWM*/
 .glazewm-grouper .container {
-    background-color: var(--background-color-secondary);
+    background-color: var(--bg-color-secondary);
     border: 1px solid var(--color-secondary);
     margin: 4 0px;
     border-radius: 6px;
@@ -335,15 +250,28 @@
     border: none;
 }
 .glazewm-tiling-direction .btn:hover {
-    background-color: var(--background-color-secondary);
+    background-color: var(--bg-color-secondary);
 }
+
 /*System info*/
-.systeminfo-grouper .container { /* The name of the css class is the name given in the config */
-    background-color: rgba(46, 52, 64, 0.8);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    margin: 4 0px;
-    border-radius: 12px;
+/*System info container*/
+
+/*
+.systeminfo-grouper .container { /* The name of the css class is the name given in the config
+    background-color: var(--bg-color-primary);
+    width: 100%;
+    padding-top: -100%;
+    border: solid;
+    border-width: 40px 10% 0% 10%;
+    border-radius: 25px;
+    border-color: var(--bg-color-secondary) var(--bg-color-primary) transparent var(--bg-color-primary);
 }
+*/
+
+.systeminfo-grouper .container { /* The name of the css class is the name given in the config */
+}
+
+/*Wifi*/
 .wifi-menu {
     font-family: 'Segoe UI';
     background-color: rgba(17, 17, 27, 0.4);
@@ -469,4 +397,118 @@
     font-size: 17px;
     color: var(--color-main);
     margin: 0px 2px 0 0;
+}
+
+/*Calendar*/
+.calendar {
+    background-color: var(--bg-color-primary);
+    border-radius: 8px;
+    border: 1px solid var(--bg-color-secondary);
+}
+.calendar .calendar-table,
+.calendar .calendar-table::item {
+    background-color: var(--bg-color-primary);
+    color: var(--text-color);
+    font-family: "Segoe UI";
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+}
+.calendar .calendar-table::item:selected {
+    color: var(--bg-color-secondary);
+    background-color: var(--color-main);
+    border-radius: 10px;
+}
+.calendar .day-label {
+    margin-top: 20px;
+}
+.calendar .day-label,
+.calendar .month-label,
+.calendar .date-label,
+.calendar .week-label,
+.calendar .holiday-label {
+    font-family: "Segoe UI";
+    font-size: 16px;
+    color: var(--text-color);
+    font-weight: 700;
+    min-width: 180px;
+    max-width: 180px;
+}
+.calendar .week-label,
+.calendar .holiday-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(162, 177, 196, 0.85);
+}
+.calendar .holiday-label {
+    color: rgba(162, 177, 196, 0.85);
+    font-weight: 700;
+}
+.calendar .month-label {
+    font-weight: normal;
+}
+.calendar .date-label {
+    font-size: 88px;
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+    margin-top: -20px;
+}
+
+/*Power menu*/
+.power-menu-widget .label {
+    color: var(--color-main);
+    font-size: 13px;
+}
+.power-menu-popup {
+    background-color: transparent
+}
+.power-menu-popup .button {
+    padding: 0;
+    width: 180px;
+    height: 230px;
+    border-radius: 8px;
+    background-color: var(--bg-color-primary);
+    border: 4px solid transparent;
+    margin: 0px;
+}
+.power-menu-popup .button.hover {
+    background-color: var(--bg-color-primary);
+    border: 4px solid var(--bg-color-primary);
+}
+.power-menu-popup .button .label {
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text3)
+}
+.power-menu-popup .button .icon {
+    font-size: 64px;
+    padding-top: 32px;
+    color: var(--text4)
+}
+.power-menu-popup .button.hover .label,
+.power-menu-popup .button.hover .icon {
+    color: rgba(255, 255, 255, 0.808)
+}
+.power-menu-popup .button.cancel .icon {
+    padding: 0;
+    margin: 0;
+}
+.power-menu-popup .button.cancel .label {
+    color: var(--red);
+    margin: 0;
+}
+.power-menu-popup .button.cancel {
+    height: 32px;
+    border-radius: 4px;
+}
+.power-menu-popup .button.cancel.hover .label {
+    color: rgb(255, 255, 255)
+}
+.uptime {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: var(--color-main);
+    font-weight: 600;
 }
