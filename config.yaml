@@ -2,11 +2,51 @@ watch_stylesheet: true
 watch_config: true
 debug: false
 update_check: true # Enable automatic update check.
+
+# Bars
 bars:
-  primary-bar:
+  ontos-bar:
     enabled: true
-    screens: ["*"]
-    class_name: "yasb-bar"
+    screens: ["HP VH240a"]
+    class_name: "ontos-bar"
+    alignment:
+      position: "top"
+      center: false
+    animation:
+      enabled: true
+      duration: 400
+    blur_effect:
+      enabled: true
+      acrylic: false
+      dark_mode: false
+      round_corners: false
+      round_corners_type: "normal"
+      border_color: "system"
+    window_flags:
+      always_on_top: false
+      windows_app_bar: true
+    dimensions:
+      width: "100%"
+      height: 40
+    padding:
+      top: 2
+      left: 5
+      bottom: 0
+      right: 5
+    widgets:
+      left:
+      - "glazewm_workspaces"
+      center:
+      - "active_window"
+      - "home"
+      - "glazewm_tiling_direction"
+      right:
+      - "clock"
+
+  pneuma-bar:
+    enabled: true
+    screens: ["HP N246v"]
+    class_name: "pneuma-bar"
     alignment:
       position: "top"
       center: false
@@ -43,6 +83,47 @@ bars:
       - "volume"
       - "clock"
       - "power_menu"
+  
+  logos-bar:
+    enabled: true
+    screens: ["MG700"]
+    class_name: "logos-bar"
+    alignment:
+      position: "top"
+      center: false
+    animation:
+      enabled: true
+      duration: 400
+    blur_effect:
+      enabled: true
+      acrylic: false
+      dark_mode: false
+      round_corners: false
+      round_corners_type: "normal"
+      border_color: "system"
+    window_flags:
+      always_on_top: false
+      windows_app_bar: true
+    dimensions:
+      width: "100%"
+      height: 40
+    padding:
+      top: 2
+      left: 5
+      bottom: 0
+      right: 5
+    widgets:
+      left:
+      - "glazewm_workspaces"
+      center:
+      - "active_window"
+      - "home"
+      - "glazewm_tiling_direction"
+      right:
+      - "volume"
+      - "clock"
+  
+# Widgets
 widgets:
   home:
     type: "yasb.home.HomeWidget"
