@@ -5,21 +5,21 @@
     
     --text-color: #FFFFFF;
 
-    --bg-color-primary: #1B1716;
-    --bg-color-secondary: #2E2E2E;
+    --bg-color-primary: rgba(27, 23, 22, 1);
+    --bg-color-secondary: rgba(46, 46, 46, 1);
     --bg-color-highlight: #666462;
 
     --ontos-color-main: rgba(209, 55, 48, 1);
-    --ontos-color-primary: rgba(108, 233, 254);
-    --ontos-color-secondary: rgba(245, 219, 114);
+    --ontos-color-primary: rgb(88, 187, 204);
+    --ontos-color-secondary: rgba(245, 219, 114, 1);
 
-    --pneuma-color-main: #63C3A7;
-    --pneuma-color-primary: #C5494E;
-    --pneuma-color-secondary: #E2D190;
+    --pneuma-color-main: rgba(99, 195, 167, 1);
+    --pneuma-color-primary: rgba(197, 73, 78, 1);
+    --pneuma-color-secondary: rgba(226, 209, 144, 1);
 
     --logos-color-main: #7A22FB;
-    --logos-color-primary: rgba(168, 126, 93);
-    --logos-color-secondary: rgba(193, 193, 205); 
+    --logos-color-primary: rgba(168, 126, 93, 1);
+    --logos-color-secondary: rgba(193, 193, 205, 1); 
     
     --color-main: var(--pneuma-color-main);
     --color-primary: var(--pneuma-color-primary);
@@ -34,12 +34,12 @@
 .ontos-bar,
 .pneuma-bar,
 .logos-bar {
-    background-color: transparent;
-    border-bottom: 1px solid var(--bg-color-secondary);
+    background-color: var(--bg-color-primary);
+    border-radius: 2px;
 }
 
 /*Containers*/
-.container-right {
+.container-left {
 }
 .container-center {
 }
@@ -144,8 +144,7 @@
 }
 .home-widget .icon {
     font-family: "Xenoblade";
-    color: var(--color-main);
-    font-size: 25pt;
+    font-size: 29pt;
 }
 .ontos-bar .home-widget .icon {
     color: var(--ontos-color-main);
@@ -160,6 +159,7 @@
 
 }
 .home-widget .icon:hover {
+    color: var(--text-color);
 }
 .home-menu {
     background-color: var(--bg-color-primary);
@@ -172,6 +172,7 @@
     font-family: 'Segoe UI';
     color: var(--text-color);
     font-weight: 600;
+    border-radius: 8px;
 }
 .home-menu .menu-item:hover {
     background-color: var(--color-primary);
@@ -190,8 +191,8 @@
 }
 .active-window-widget .widget-container .label {
     padding: 0;
-    font-size: 21px;
-    font-style: italic;
+    font-size: 16pt;
+    font-weight: normal
 }
 .active-window-widget .widget-container .label.alt {
 }
@@ -202,42 +203,53 @@
 
 /*GlazeWM*/
 .glazewm-grouper .container {
-    background-color: var(--bg-color-secondary);
-    border: 1px solid var(--color-secondary);
-    margin: 4 0px;
-    border-radius: 6px;
 }
 .glazewm-workspaces {
     margin: 0;
+    border: 1px solid transparent;
 }
 .glazewm-workspaces .ws-btn {
-    font-size: 14px;
-    background-color: transparent;
+    font-size: var(--text-size);
     border: none;
-    border-radius: 6px;
-    padding: 2px 6px;
+    padding: 0px 4px 0px 4px;
     margin: 0 2px 0 2px;
-    color: var(--color-primary);
 }
-.glazewm-workspaces .ws-btn.active_populated {
-    color: var(--color-main);
-    background-color: var(--color-primary);
-}
+.glazewm-workspaces .ws-btn.active_populated,
 .glazewm-workspaces .ws-btn.active_empty {
-    color: var(--text-color);
-    background-color: var(--color-primary);
+    border-radius: 0px;
 }
-.glazewm-workspaces .ws-btn.populated {
-    color: var(--text-color);
+
+.pneuma-bar .glazewm-workspaces .ws-btn.active_populated,
+.pneuma-bar .glazewm-workspaces .ws-btn.active_empty {
+    background-color: var(--pneuma-color-primary);
 }
+
+.logos-bar .glazewm-workspaces .ws-btn.active_populated,
+.logos-bar .glazewm-workspaces .ws-btn.active_empty {
+    background-color: var(--logos-color-primary);
+}
+
+.ontos-bar .glazewm-workspaces .ws-btn.active_populated,
+.ontos-bar .glazewm-workspaces .ws-btn.active_empty {
+    background-color: var(--ontos-color-primary);
+}
+.glazewm-workspaces .ws-btn.populated,
 .glazewm-workspaces .ws-btn.empty {
-    color: var(--text-color);
 }
 .glazewm-workspaces .ws-btn:hover,
 .glazewm-workspaces .ws-btn.populated:hover,
 .glazewm-workspaces .ws-btn.empty:hover {
-    background-color: var(--color-primary);
+    background-color: var(--bg-color-highlight);
 }
+.glazewm-workspaces .ws-btn .label {
+    color: var(--text-color);
+    font-size: var(--text-size);
+}
+.glazewm-workspaces .ws-btn .icon {
+    margin: 0 3px;
+}
+
+/*Glazewm Tiling direction*/
 .glazewm-tiling-direction {
     background-color: transparent;
     padding: 0;
@@ -246,8 +258,16 @@
 .glazewm-tiling-direction .btn {
     font-size: 18pt;
     padding: 0 4px 0 4px;
-    color: var(--color-primary);
     border: none;
+}
+.ontos-bar .glazewm-tiling-direction .btn {
+    color: var(--ontos-color-primary);
+}
+.pneuma-bar .glazewm-tiling-direction .btn {
+    color: var(--pneuma-color-primary);
+}
+.logos-bar .glazewm-tiling-direction .btn {
+    color: var(--logos-color-primary);
 }
 .glazewm-tiling-direction .btn:hover {
     background-color: var(--bg-color-secondary);
@@ -271,7 +291,58 @@
 .systeminfo-grouper .container { /* The name of the css class is the name given in the config */
 }
 
+/*CPU*/
+.cpu-widget {
+}
+.cpu-widget.your_class {} /* If you are using class_name option */
+.cpu-widget .widget-container {
+    margin: 0 0;
+}
+.cpu-widget .widget-container .label {
+
+}
+.cpu-widget .widget-container .label.alt {}
+.cpu-widget .widget-container .icon {
+    color: var(--pneuma-color-main);
+}
+.cpu-widget .label.status-low {}
+.cpu-widget .label.status-medium {}
+.cpu-widget .label.status-high {}
+.cpu-widget .label.status-critical {}
+/* CPU progress bar styles if enabled */
+.cpu-widget .progress-circle {} 
+
+/*Memory*/
+.memory-widget {}
+.memory-widget.your_class {} /* If you are using class_name option */
+.memory-widget .widget-container {
+}
+.memory-widget .label {}
+.memory-widget .label.alt {}
+.memory-widget .icon {
+    color: var(--pneuma-color-main);
+}
+.memory-widget .label.status-low {}
+.memory-widget .label.status-medium {}
+.memory-widget .label.status-high {}
+.memory-widget .label.status-critical {}
+/* Memory progress bar styles if enabled */
+.memory-widget .progress-circle {} 
+
 /*Wifi*/
+.wifi-widget {}
+.wifi-widget.your_class {} /* If you are using class_name option */
+.wifi-widget .widget-container {
+}
+.wifi-widget .widget-container .label {
+}
+.wifi-widget .widget-container .label.alt {
+
+}
+.wifi-widget .widget-container .icon {
+    font-size: var(--window-icon-size);
+    color: var(--pneuma-color-main);
+}
 .wifi-menu {
     font-family: 'Segoe UI';
     background-color: rgba(17, 17, 27, 0.4);
@@ -393,12 +464,18 @@
     background-color: rgba(255, 255, 255, 0.1);
     border-radius: 4px;
 }
+
+/*Volume*/
 .volume-widget .icon {
     font-size: 17px;
-    color: var(--color-main);
     margin: 0px 2px 0 0;
 }
-
+.pneuma-bar .volume-widget .icon {
+    color: var(--pneuma-color-main);
+}
+.logos-bar .volume-widget .icon {
+    color: var(--logos-color-main);
+}
 /*Calendar*/
 .calendar {
     background-color: var(--bg-color-primary);
@@ -453,62 +530,4 @@
     font-weight: 900;
     color: rgb(255, 255, 255);
     margin-top: -20px;
-}
-
-/*Power menu*/
-.power-menu-widget .label {
-    color: var(--color-main);
-    font-size: 13px;
-}
-.power-menu-popup {
-    background-color: transparent
-}
-.power-menu-popup .button {
-    padding: 0;
-    width: 180px;
-    height: 230px;
-    border-radius: 8px;
-    background-color: var(--bg-color-primary);
-    border: 4px solid transparent;
-    margin: 0px;
-}
-.power-menu-popup .button.hover {
-    background-color: var(--bg-color-primary);
-    border: 4px solid var(--bg-color-primary);
-}
-.power-menu-popup .button .label {
-    margin-bottom: 8px;
-    font-size: 16px;
-    font-weight: 500;
-    color: var(--text3)
-}
-.power-menu-popup .button .icon {
-    font-size: 64px;
-    padding-top: 32px;
-    color: var(--text4)
-}
-.power-menu-popup .button.hover .label,
-.power-menu-popup .button.hover .icon {
-    color: rgba(255, 255, 255, 0.808)
-}
-.power-menu-popup .button.cancel .icon {
-    padding: 0;
-    margin: 0;
-}
-.power-menu-popup .button.cancel .label {
-    color: var(--red);
-    margin: 0;
-}
-.power-menu-popup .button.cancel {
-    height: 32px;
-    border-radius: 4px;
-}
-.power-menu-popup .button.cancel.hover .label {
-    color: rgb(255, 255, 255)
-}
-.uptime {
-    font-size: 14px;
-    margin-bottom: 10px;
-    color: var(--color-main);
-    font-weight: 600;
 }
