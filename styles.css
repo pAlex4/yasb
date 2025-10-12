@@ -26,16 +26,16 @@
     --color-secondary: var(--pneuma-color-secondary);
 }
 * {
-    font-size: 12px;
+    font-size: 14px;
     color: var(--text-color);
-    font-weight: 600;
+    font-weight: normal;
     font-family: "segoe UI", "JetBrainsMono NFP";
 }
 .ontos-bar,
 .pneuma-bar,
 .logos-bar {
-    background-color: var(--bg-color-primary);
-    border-radius: 2px;
+    background-color: transparent;
+    border-radius: 7px;
 }
 
 /*Containers*/
@@ -44,6 +44,20 @@
 .container-center {
 }
 .container-right {
+    padding-right: -11px;
+}
+
+.systeminfo-grouper .container,
+.center-grouper .container,
+.clock-widget .widget-container,
+.glazewm-workspaces { /* The name of the css class is the name given in the config */
+    background-color: var(--bg-color-primary);
+    padding: 0 10px;
+    border-radius: 7px;
+    border: 1px solid var(--bg-color-highlight);
+}
+.clock-widget .widget-container{
+    
 }
 
 /* Global styles for ToolTip */
@@ -192,31 +206,25 @@
 .active-window-widget .widget-container .label {
     padding: 0;
     font-size: 16pt;
-    font-weight: normal
+    font-weight: normal;
 }
 .active-window-widget .widget-container .label.alt {
 }
 .active-window-widget .widget-container .icon {
 }
 
-
-
 /*GlazeWM*/
-.glazewm-grouper .container {
-}
 .glazewm-workspaces {
-    margin: 0;
-    border: 1px solid transparent;
+    
 }
 .glazewm-workspaces .ws-btn {
     font-size: var(--text-size);
     border: none;
-    padding: 0px 4px 0px 4px;
-    margin: 0 2px 0 2px;
+    padding: 0px 4px;
 }
 .glazewm-workspaces .ws-btn.active_populated,
 .glazewm-workspaces .ws-btn.active_empty {
-    border-radius: 0px;
+    border-radius: 7px;
 }
 
 .pneuma-bar .glazewm-workspaces .ws-btn.active_populated,
@@ -273,24 +281,10 @@
     background-color: var(--bg-color-secondary);
 }
 
-/*System info*/
 /*System info container*/
 
-/*
-.systeminfo-grouper .container { /* The name of the css class is the name given in the config
-    background-color: var(--bg-color-primary);
-    width: 100%;
-    padding-top: -100%;
-    border: solid;
-    border-width: 40px 10% 0% 10%;
-    border-radius: 25px;
-    border-color: var(--bg-color-secondary) var(--bg-color-primary) transparent var(--bg-color-primary);
-}
-*/
 
-.systeminfo-grouper .container { /* The name of the css class is the name given in the config */
-}
-
+/*System info*/
 /*CPU*/
 .cpu-widget {
 }

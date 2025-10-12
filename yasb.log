@@ -3842,3 +3842,577 @@ KeyError: ''
 2025-10-03 21:41:36,877 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
 2025-10-03 21:41:36,992 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
 2025-10-03 21:41:36,995 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-03 23:12:03,583 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-06 16:17:49,480 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-06 16:17:49,485 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-06 16:17:49,487 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-06 16:17:49,873 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-06 16:17:52,193 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-06 16:17:53,321 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-06 16:17:53,322 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-06 16:17:53,570 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-06 16:17:53,622 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-06 20:40:31,892 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-07 16:28:40,494 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-07 16:28:40,495 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-07 16:28:40,495 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-07 16:28:41,447 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-07 16:28:48,232 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-07 16:28:49,295 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-07 16:28:49,296 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-07 16:28:49,489 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-07 16:28:49,496 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-07 19:35:18,070 [ERROR] [MainThread] [root/app_icons.py:170]: GetIconInfo failed: 596902239
+2025-10-07 19:35:18,104 [ERROR] [MainThread] [root/app_icons.py:170]: GetIconInfo failed: 352848281
+2025-10-07 19:35:18,105 [ERROR] [MainThread] [root/app_icons.py:170]: GetIconInfo failed: 352848281
+2025-10-07 21:40:57,347 [INFO] [MainThread] [root/controller.py:15]: Reloading Bar from context menu...
+2025-10-07 21:40:57,450 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-07 21:40:57,450 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-07 21:40:58,709 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-07 21:40:58,742 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-07 21:40:58,748 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-07 21:40:58,750 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-07 21:40:59,652 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-07 21:40:59,652 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-07 21:40:59,653 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-07 21:41:01,793 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-07 21:41:04,779 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-07 21:41:05,759 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-07 21:41:05,759 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-07 21:41:05,845 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-07 21:41:05,846 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-07 21:41:28,126 [INFO] [MainThread] [root/controller.py:35]: Exiting Application from tray...
+2025-10-07 21:41:28,228 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-07 21:41:28,228 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-07 21:41:28,988 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-07 21:41:28,997 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-07 21:41:29,008 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-07 21:41:29,025 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-07 21:41:33,165 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-07 21:41:33,165 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-07 21:41:33,166 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-07 21:41:36,069 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-07 21:41:36,880 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-07 21:41:37,846 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-07 21:41:37,847 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-07 21:41:37,988 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-07 21:41:37,989 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-07 21:49:57,700 [INFO] [MainThread] [root/controller.py:15]: Reloading Bar from context menu...
+2025-10-07 21:49:57,809 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-07 21:49:57,809 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-07 21:49:58,121 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-07 21:49:58,121 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-07 21:49:58,121 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-07 21:49:58,121 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-07 21:49:59,038 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-07 21:49:59,052 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-07 21:49:59,058 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-07 21:49:59,060 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-07 21:49:59,374 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-07 21:50:02,825 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-07 21:50:03,537 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-07 21:50:04,540 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-07 21:50:04,540 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-07 21:50:04,676 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-07 21:50:04,679 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-07 22:08:33,087 [INFO] [MainThread] [root/controller.py:35]: Exiting Application...
+2025-10-07 22:08:33,193 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-07 22:08:33,193 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-07 22:08:34,109 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-07 22:08:34,120 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-07 22:08:34,128 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-07 22:08:34,131 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-08 16:42:43,618 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-08 16:42:43,619 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-08 16:42:43,619 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-08 16:42:43,834 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-08 16:42:44,631 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-08 16:42:45,409 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-08 16:42:45,410 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-08 16:42:45,597 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-08 16:42:45,602 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-08 19:07:33,218 [INFO] [MainThread] [root/controller.py:35]: Exiting Application...
+2025-10-08 19:07:33,322 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-08 19:07:33,322 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-08 19:07:34,211 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-08 19:07:34,229 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-08 19:07:34,236 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-08 19:07:34,238 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-09 15:02:34,140 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-09 15:02:34,140 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-09 15:02:34,140 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-09 15:02:34,886 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-09 15:02:41,205 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-09 15:02:42,170 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-09 15:02:42,171 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-09 15:02:42,289 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-09 15:02:42,292 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-09 19:57:01,282 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-10 12:16:59,031 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-10 12:16:59,033 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-10 12:16:59,036 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-10 12:17:00,278 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-10 12:17:06,640 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-10 12:17:07,561 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-10 12:17:07,562 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-10 12:17:07,733 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-10 12:17:07,736 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-10 13:51:23,989 [INFO] [MainThread] [root/bar_manager.py:80]: Screens updated. Re-initialising all bars.
+2025-10-10 13:51:23,991 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of screen update.
+2025-10-10 13:51:24,104 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-10 13:51:24,104 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-10 13:51:25,797 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-10 13:51:25,808 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-10 13:51:25,813 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-10 13:51:25,821 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-10 13:51:26,778 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-10 13:51:26,778 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-10 13:51:26,779 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-10 13:51:27,406 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-10 13:51:30,356 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-10 13:51:31,502 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-10 13:51:31,503 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-10 13:51:31,624 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-10 13:51:31,625 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-10 14:09:12,896 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-10 15:45:01,817 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-10 15:45:01,817 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-10 15:45:01,817 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-10 15:45:02,207 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-10 15:45:04,032 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-10 15:45:04,867 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-10 15:45:04,868 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-10 15:45:05,031 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-10 15:45:05,033 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-10 16:25:45,537 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-10 18:19:05,785 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-10 18:19:05,786 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-10 18:19:05,786 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-10 18:19:06,051 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-10 18:19:07,070 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-10 18:19:07,787 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-10 18:19:07,788 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-10 18:19:07,986 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-10 18:19:07,989 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-10 21:40:48,998 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-11 15:42:57,836 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-11 15:42:57,837 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-11 15:42:57,837 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-11 15:42:58,790 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-11 15:43:05,952 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-11 15:43:06,933 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-11 15:43:06,935 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-11 15:43:07,077 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-11 15:43:07,079 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-11 16:38:25,685 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-11 21:00:08,961 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-11 21:00:08,962 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-11 21:00:08,962 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-11 21:00:09,616 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-11 21:00:15,507 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-11 21:00:16,625 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-11 21:00:16,626 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-11 21:00:16,760 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-11 21:00:16,761 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-11 23:20:36,662 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-11 23:30:28,479 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-11 23:30:28,480 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-11 23:30:28,480 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-11 23:30:29,310 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-11 23:30:34,053 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-11 23:30:35,771 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-11 23:30:35,773 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-11 23:30:35,874 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-11 23:30:35,876 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 00:37:05,847 [INFO] [MainThread] [root/controller.py:15]: Reloading Bar from context menu...
+2025-10-12 00:37:05,951 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 00:37:05,951 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 00:37:06,205 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 00:37:06,215 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 00:37:06,217 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 00:37:06,218 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 00:37:07,633 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 00:37:07,634 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 00:37:07,634 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 00:37:08,208 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 00:37:11,080 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 00:37:12,338 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 00:37:12,340 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 00:37:12,465 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 00:37:12,467 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 01:04:50,733 [INFO] [MainThread] [root/controller.py:35]: Exiting Application...
+2025-10-12 01:04:50,837 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 01:04:50,837 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 01:04:51,726 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 01:04:51,749 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 01:04:51,754 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 01:04:51,769 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 11:59:01,602 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 11:59:01,604 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 11:59:01,605 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 11:59:02,279 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 11:59:05,545 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 11:59:06,496 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 11:59:06,497 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 11:59:06,588 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 11:59:06,589 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:10:41,619 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:10:41,729 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:10:41,729 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:10:41,734 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:10:42,641 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:10:42,646 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:10:42,652 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:10:42,653 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:10:44,002 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:10:44,003 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:10:44,003 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:10:44,484 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:10:47,767 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:10:48,549 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:10:48,549 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:10:48,683 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:10:48,745 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:19:56,264 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:19:56,369 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:19:56,369 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:19:56,373 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:19:56,724 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:19:56,725 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:19:56,726 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:19:56,726 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:19:57,272 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:19:57,278 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:19:57,291 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:19:57,292 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:19:57,478 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:19:57,931 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:19:58,791 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:19:59,266 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:19:59,267 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:19:59,494 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:19:59,510 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:25:51,363 [ERROR] [MainThread] [root/base.py:88]: Failed to execute callback of type '' with args: []
+Traceback (most recent call last):
+  File "D:\a\yasb\yasb\src\core\widgets\base.py", line 86, in _run_callback
+KeyError: ''
+2025-10-12 12:41:14,595 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:41:14,709 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:41:14,709 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:41:14,713 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:41:15,070 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:41:15,070 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:41:15,073 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:41:15,073 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:41:15,586 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:41:15,592 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:41:15,594 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:41:15,597 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:41:15,824 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:41:16,232 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:41:17,029 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:41:17,518 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:41:17,519 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:41:17,794 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:41:17,798 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:41:21,900 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:41:22,006 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:41:22,006 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:41:22,010 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:41:22,570 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:41:22,572 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:41:22,572 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:41:22,572 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:41:22,934 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:41:22,940 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:41:22,953 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:41:22,954 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:41:23,073 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:41:23,565 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:41:24,349 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:41:24,836 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:41:24,837 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:41:24,981 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:41:25,021 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:46:42,626 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:46:42,735 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:46:42,735 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:46:42,737 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:46:43,109 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:46:43,110 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:46:43,110 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:46:43,110 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:46:43,622 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:46:43,627 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:46:43,643 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:46:43,644 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:46:43,863 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:46:44,273 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:46:45,090 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:46:45,556 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:46:45,556 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:46:45,699 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:46:45,749 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:47:39,839 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:47:39,947 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:47:39,947 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:47:39,951 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:47:40,440 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:47:40,442 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:47:40,442 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:47:40,442 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:47:40,882 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:47:40,898 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:47:40,908 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:47:40,923 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:47:41,194 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:47:41,411 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:47:42,214 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:47:42,728 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:47:42,730 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:47:42,885 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:47:42,930 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:54:52,609 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:54:52,714 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:54:52,714 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:54:52,719 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:54:53,215 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:54:53,217 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:54:53,217 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:54:53,218 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:54:53,764 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:54:53,784 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:54:53,794 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:54:53,814 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:54:53,969 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:54:54,248 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:54:55,024 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:54:55,526 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:54:55,528 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:54:55,727 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:54:55,735 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:55:00,042 [ERROR] [MainThread] [root/base.py:88]: Failed to execute callback of type '' with args: []
+Traceback (most recent call last):
+  File "D:\a\yasb\yasb\src\core\widgets\base.py", line 86, in _run_callback
+KeyError: ''
+2025-10-12 12:55:04,565 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:55:04,669 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:55:04,669 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:55:04,674 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:55:05,119 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:55:05,119 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:55:05,120 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:55:05,120 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:55:05,635 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:55:05,641 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:55:05,645 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:55:05,649 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:55:05,873 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:55:06,302 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:55:07,175 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:55:07,721 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:55:07,722 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:55:08,005 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:55:08,008 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:55:16,200 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:55:16,301 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:55:16,301 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:55:16,305 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:55:16,665 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:55:16,667 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:55:16,667 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:55:16,667 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:55:17,177 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:55:17,183 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:55:17,196 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:55:17,197 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:55:17,421 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:55:17,887 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:55:18,673 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:55:19,130 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:55:19,130 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:55:19,387 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:55:19,394 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:55:27,075 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:55:27,176 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:55:27,176 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:55:27,181 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:55:27,539 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:55:27,539 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:55:27,541 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:55:27,541 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:55:28,056 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:55:28,062 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:55:28,077 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:55:28,078 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:55:28,292 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:55:28,738 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:55:29,576 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:55:30,083 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:55:30,085 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:55:30,369 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:55:30,371 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:56:52,614 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:56:52,717 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:56:52,717 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:56:52,721 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:56:53,214 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:56:53,215 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:56:53,215 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:56:53,216 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:56:53,625 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:56:53,628 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:56:53,644 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:56:53,645 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:56:53,717 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:56:54,200 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:56:55,015 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:56:55,486 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:56:55,486 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:56:55,622 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:56:55,671 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 12:57:31,962 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 12:57:32,073 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 12:57:32,073 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 12:57:32,076 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 12:57:32,511 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 12:57:32,513 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 12:57:32,514 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 12:57:32,514 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 12:57:32,996 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 12:57:32,999 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 12:57:33,007 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 12:57:33,010 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 12:57:33,266 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 12:57:33,620 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 12:57:34,422 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 12:57:34,925 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 12:57:34,927 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 12:57:35,076 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 12:57:35,110 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 13:03:27,621 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 13:03:27,733 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 13:03:27,733 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 13:03:27,738 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 13:03:28,097 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 13:03:28,099 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 13:03:28,099 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 13:03:28,099 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 13:03:28,639 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 13:03:28,644 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 13:03:28,654 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 13:03:28,656 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 13:03:28,856 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 13:03:29,376 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 13:03:29,560 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 13:03:31,043 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 13:03:31,044 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 13:03:31,115 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 13:03:31,115 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 13:04:58,775 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 13:04:58,880 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 13:04:58,880 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 13:04:58,885 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 13:04:59,325 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 13:04:59,340 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 13:04:59,347 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 13:04:59,347 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 13:04:59,795 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 13:04:59,802 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 13:04:59,814 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 13:04:59,815 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 13:04:59,848 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 13:05:00,160 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 13:05:00,420 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 13:05:02,001 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 13:05:02,001 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 13:05:02,055 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 13:05:02,056 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 13:05:07,790 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 13:05:07,897 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 13:05:07,897 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 13:05:07,902 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 13:05:08,306 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 13:05:08,307 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 13:05:08,307 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 13:05:08,307 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 13:05:08,797 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 13:05:08,804 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 13:05:08,820 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 13:05:08,821 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 13:05:09,061 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 13:05:09,514 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 13:05:09,694 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 13:05:11,181 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 13:05:11,182 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 13:05:11,255 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 13:05:11,256 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 13:05:16,691 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 13:05:16,804 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 13:05:16,804 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 13:05:16,808 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 13:05:17,283 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 13:05:17,284 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 13:05:17,287 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 13:05:17,287 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 13:05:17,722 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 13:05:17,733 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 13:05:17,749 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 13:05:17,750 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 13:05:17,788 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 13:05:18,096 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 13:05:18,341 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 13:05:19,836 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 13:05:19,837 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 13:05:19,907 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 13:05:19,908 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 13:05:25,658 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 13:05:25,769 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 13:05:25,769 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 13:05:25,773 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 13:05:26,262 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 13:05:26,262 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 13:05:26,263 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 13:05:26,263 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 13:05:26,678 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 13:05:26,684 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 13:05:26,691 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 13:05:26,692 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 13:05:26,764 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 13:05:27,074 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 13:05:27,313 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 13:05:28,776 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 13:05:28,777 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 13:05:28,836 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 13:05:28,837 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 13:08:21,014 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 13:08:21,117 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 13:08:21,117 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 13:08:21,122 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 13:08:21,591 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 13:08:21,593 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 13:08:21,593 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 13:08:21,594 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 13:08:22,088 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 13:08:22,100 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 13:08:22,107 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 13:08:22,111 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-10-12 13:08:22,346 [INFO] [MainThread] [root/main.py:73]: Previous instance exited, continuing startup.
+2025-10-12 13:08:22,753 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-10-12 13:08:22,926 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-10-12 13:08:24,375 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-10-12 13:08:24,376 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\alep4\.config\yasb
+2025-10-12 13:08:24,439 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-10-12 13:08:24,441 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-10-12 13:10:19,965 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of config change.
+2025-10-12 13:10:20,074 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-10-12 13:10:20,074 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-10-12 13:10:20,079 [INFO] [MainThread] [root/bar_manager.py:76]: Successfully loaded updated config and re-initialised all bars.
+2025-10-12 13:10:20,433 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.3
+2025-10-12 13:10:20,434 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-10-12 13:10:20,434 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-10-12 13:10:20,434 [INFO] [MainThread] [root/main.py:47]: Waiting for previous YASB instance to exit...
+2025-10-12 13:10:21,096 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-10-12 13:10:21,142 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-10-12 13:10:21,146 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-10-12 13:10:21,210 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing

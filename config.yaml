@@ -6,7 +6,7 @@ update_check: true # Enable automatic update check.
 # Bars
 bars:
   ontos-bar:
-    enabled: true
+    enabled: false
     screens: ["HP VH240a"]
     class_name: "ontos-bar"
     alignment:
@@ -45,7 +45,7 @@ bars:
 
   pneuma-bar:
     enabled: true
-    screens: ["HP N246v"]
+    screens: ["*"]
     class_name: "pneuma-bar"
     alignment:
       position: "top"
@@ -54,7 +54,7 @@ bars:
       enabled: true
       duration: 400
     blur_effect:
-      enabled: true
+      enabled: false
       acrylic: false
       dark_mode: false
       round_corners: false
@@ -75,15 +75,13 @@ bars:
       left:
       - "glazewm_workspaces"
       center:
-      - "active_window"
-      - "home"
-      - "glazewm_tiling_direction"
+      - "center-grouper"
       right:
       - "systeminfo-grouper"
       - "clock"
   
   logos-bar:
-    enabled: true
+    enabled: false
     screens: ["MG700"]
     class_name: "logos-bar"
     alignment:
@@ -349,3 +347,13 @@ widgets:
         radius: 3
         offset: [ 1, 1 ]
   
+  # center
+  center-grouper:
+    type: "yasb.grouper.GrouperWidget"
+    options:
+      class_name: "center-grouper"
+      widgets: [
+        "active_window",
+        "home",
+        "glazewm_tiling_direction"
+      ]
