@@ -54,8 +54,8 @@
     background-color: var(--bg-color-primary);
     padding: 0 10px;
     border-radius: 7px;
-    border: 1px solid var(--bg-color-highlight);
 }
+
 .clock-widget .widget-container{
     
 }
@@ -154,11 +154,15 @@
 
 /*home widget*/
 .home-widget {
-    padding: 0 12px;
+    padding: 0 8px;
+    background-color: var(--bg-color-primary);
+    border-radius: 7px;
+    margin-right: 7px;
+
 }
 .home-widget .icon {
     font-family: "Xenoblade";
-    font-size: 29pt;
+    font-size: 26pt;
 }
 .ontos-bar .home-widget .icon {
     color: var(--ontos-color-main);
